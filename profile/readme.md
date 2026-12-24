@@ -50,6 +50,11 @@ Town: **Cugir**, country: **Romania**.
 
 [Solar Bear Vehicle CAD](https://github.com/solar-b/cad)
 
+## Software utilized
+
+- [OpenSCAD](https://openscad.org) - for 3D design.
+- [Real Cut 1D](https://optimalprograms.com/realcut1d.htm), free version, - for minimizing waste when cutting linear materials (bars) (if you have a lot of bars to cut from).
+
 ## Materials and prices
 
 Prices are specific to my region (Cugir, Romania). I have not searched for better prices from distant stores. Prices do not include shipping (because I purchased the materials from nearby stores and the shipping was free).
@@ -86,7 +91,7 @@ electrical cable | many | m | ? | ? | | local |
 horn | 1 | pcs | ? | ? | | local |
 screws, nuts, washers (M5, M6, M8, M10, M12)| many | pcs | ? | ? | everywhere | local |
 
-## Tools
+## Tools required
 
 - Drill / screw driver machine. I have a [Milwaukee M18 FDD3](https://www.milwaukeetool.com/).
 - Welding machine. I have a [Lorch Handy 160](https://lorch.eu).
@@ -94,10 +99,6 @@ screws, nuts, washers (M5, M6, M8, M10, M12)| many | pcs | ? | ? | everywhere | 
 - Drill bits.
 - Many others...
 
-## Software
-
-- [OpenSCAD](https://openscad.org) - for 3D design.
-- [Real Cut 1D](https://optimalprograms.com/realcut1d.htm) - for minimizing waste when cutting linear materials (bars) (if you have a lot of bars to cut from).
 
 ## Build instructions
 
